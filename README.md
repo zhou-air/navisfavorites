@@ -1,8 +1,19 @@
-# NavisFavorites · Navisworks 模型收藏夹
+# NavisFavorites · Autodesk Navisworks 模型收藏夹与版本迁移插件
+
+[English overview and quick start](README.en.md)
+
+**Navisworks Manage 2024 model bookmarks and revision migration.** 将常用工程模型节点收藏、定位、显隐，并在确定的修订版模型之间复用收藏。
 
 NavisFavorites 是面向 Autodesk Navisworks Manage 2024 的本机收藏夹插件。V0.2 修复了用户级 Bundle 的自动发现链路，增加顶部独立“收藏夹”页签和“工具附加模块”备用入口，并可把旧版模型收藏严格迁移到修改版模型。
 
 插件只保存模型节点引用，只改变当前 Navisworks 会话的选择和临时显隐；不会保存或修改 NWC/NWF/NWD。
+
+## 常见使用场景
+
+- **怎样在 Navisworks 中收藏常用设备、管道或模型节点？** 将当前同一源模型的选择添加到收藏夹，之后可快速选择、隐藏或显示，不修改模型文件。
+- **模型换了修订版，收藏夹能否继承？** V0.2 支持严格版本迁移。只有候选版本确定且满足结构判断条件时自动迁移；不匹配、有歧义的对象列入报告，而不是猜测。
+- **支持哪些版本？** 当前编译目标为 Navisworks Manage 2024、Windows x64、.NET Framework 4.8；未承诺 2025/2026 兼容。
+- **需要游戏式 WASD 相机导航？** 这是不同的功能，可查看 [NavisGameNavigation](https://github.com/zhou-air/NavisGameNavigation)。
 
 ## 支持环境
 
